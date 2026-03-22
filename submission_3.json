@@ -1,0 +1,6 @@
+{
+  "prompt": "A high-resolution, photorealistic surrealism diptych. Left panel: hundreds of individual, precarious, leaning wooden shacks, each with a single red door, all tilting extremely and uniformly 60 degrees down to the bottom-left corner. Right panel: a vast, towering cliff-face or pyramid composed of thousands of the same shacks, but the cliff-face itself is sweeping in a perfect, aggressive upward arc toward the upper-right corner. The overall structure’s silhouette must contradict the local tilt. Overcast studio lighting, hyper-texture wood grain, no text, no charts. --ar 16:9",
+  "model": "DALL-E 3",
+  "paradox": "Simpson's Paradox",
+  "visual_logic": "This diptych uses a micro/macro contrast. Locally, individual doors lean hard bottom-left. Globally, when grouped, the entire structure forms an upward, right-sweeping arc, demonstrating a trend appearing in subgroups but reversing when combined."
+}
